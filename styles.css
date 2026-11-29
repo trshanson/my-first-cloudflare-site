@@ -670,6 +670,14 @@ h2 {
   font-weight: 700;
 }
 
+.list-cta {
+  margin-top: 1.35rem;
+}
+
+.list-cta .btn-primary {
+  width: min(100%, 22rem);
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
